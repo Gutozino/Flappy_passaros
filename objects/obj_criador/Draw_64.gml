@@ -16,6 +16,12 @@ draw_sprite_ext(spr_fase, global.level, _meio_da_tela, 30, 2, 2, 0, c_white, 1);
 //Desenhando meu texto de pontuação
 draw_text(15, 8, "Pontuação:");
 
+//Desehando meu icone de coletaveis
+draw_sprite_ext(spr_icone, 0, 50, 70, 2.5, 2.5, 0, c_white, 1);
+
+//Desenhando a quantidade de coletaveis
+draw_text(90, 55, global.coletavel_pt);
+
 //Resetando a minha fonte
 draw_set_font(-1)
 

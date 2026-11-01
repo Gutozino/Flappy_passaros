@@ -10,6 +10,7 @@
     {"id":{"name":"obj_arara","path":"objects/obj_arara/obj_arara.yy",},"order":0,},
     {"id":{"name":"spr_liberado","path":"sprites/spr_liberado/spr_liberado.yy",},"order":3,},
     {"id":{"name":"spr_icone","path":"sprites/spr_icone/spr_icone.yy",},"order":2,},
+    {"id":{"name":"obj_coletavel_exp","path":"objects/obj_coletavel_exp/obj_coletavel_exp.yy",},"order":5,},
     {"id":{"name":"spr_fase","path":"sprites/spr_fase/spr_fase.yy",},"order":1,},
     {"id":{"name":"spr_coruja","path":"sprites/spr_coruja/spr_coruja.yy",},"order":2,},
     {"id":{"name":"spr_rf_arvores","path":"sprites/spr_rf_arvores/spr_rf_arvores.yy",},"order":6,},

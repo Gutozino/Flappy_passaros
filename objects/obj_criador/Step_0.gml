@@ -18,8 +18,16 @@ if(global.game_over == true){
 	global.level = 1	
 }
 
+
 //Aumentando a velocidade das arvores, 
 //conforme meu level aumente
+if(global.game_over == false)
+{
 layer_hspeed("bg_arvores", - global.level);
 layer_hspeed("bg_rf_arvores", - global.level);
-
+layer_hspeed("bg_rf_agua", - global.level * 0.5);
+}
+else
+{
+	perdi_jogo()
+}
