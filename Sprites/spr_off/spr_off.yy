@@ -28,9 +28,9 @@
   "gridX": 0,
   "gridY": 0,
   "frames": [
-    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"2ae8ee6b-3649-4717-b173-73bb8bda6299",},
-    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"004f1522-3bbd-4b77-8a12-9450f78660e2",},
-    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"19df29e5-18b5-4818-b40b-868a195e6679",},
+    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"eef10fc8-a830-4053-8364-3e8bdaf19d50",},
+    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"f7d60545-429f-46a2-a60a-cf712dcbf9fb",},
+    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"94f458b8-32e3-4735-93fe-b1221b89d265",},
   ],
   "sequence": {
     "resourceType": "GMSequence",
@@ -47,9 +47,9 @@
     "moments": {"Keyframes":[],"resourceVersion":"1.0","resourceType":"KeyframeStore<MomentsEventKeyframe>",},
     "tracks": [
       {"resourceType":"GMSpriteFramesTrack","resourceVersion":"1.0","name":"frames","spriteId":null,"keyframes":{"Keyframes":[
-            {"id":"100302a7-86f1-4fd2-b2d7-6dc60e42f7ff","Key":0.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"2ae8ee6b-3649-4717-b173-73bb8bda6299","path":"sprites/spr_off/spr_off.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
-            {"id":"bf40adfa-071e-47c8-b9f8-a91f897f2e63","Key":1.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"004f1522-3bbd-4b77-8a12-9450f78660e2","path":"sprites/spr_off/spr_off.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
-            {"id":"bcfeca51-e60f-4baa-852c-3c7069afa6eb","Key":2.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"19df29e5-18b5-4818-b40b-868a195e6679","path":"sprites/spr_off/spr_off.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"91e7df34-6bf8-4c3b-a1e4-346fd3270fc6","Key":0.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"eef10fc8-a830-4053-8364-3e8bdaf19d50","path":"sprites/spr_off/spr_off.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"6544b207-6037-4aa3-a8b7-932ebae2bf58","Key":1.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"f7d60545-429f-46a2-a60a-cf712dcbf9fb","path":"sprites/spr_off/spr_off.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"cfd56282-53e0-4c74-b914-a412d453f9c5","Key":2.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"94f458b8-32e3-4735-93fe-b1221b89d265","path":"sprites/spr_off/spr_off.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
           ],"resourceVersion":"1.0","resourceType":"KeyframeStore<SpriteFrameKeyframe>",},"trackColour":0,"inheritsTrackColour":true,"builtinName":0,"traits":0,"interpolation":1,"tracks":[],"events":[],"isCreationTrack":false,"modifiers":[],},
     ],
     "visibleRange": null,
@@ -68,9 +68,33 @@
     "eventStubScript": null,
   },
   "layers": [
-    {"resourceType":"GMImageLayer","resourceVersion":"1.0","name":"d617c06e-5f08-4129-86b6-c3c541ffdfe2","visible":true,"isLocked":false,"blendMode":0,"opacity":100.0,"displayName":"default",},
+    {"resourceType":"GMImageLayer","resourceVersion":"1.0","name":"bfac9552-052a-4e04-ab70-9739b0ff1cff","visible":true,"isLocked":false,"blendMode":0,"opacity":100.0,"displayName":"default",},
   ],
-  "nineSlice": null,
+  "nineSlice": {
+    "left": 17,
+    "top": 23,
+    "right": 17,
+    "bottom": 23,
+    "guideColour": [
+      4294902015,
+      4294902015,
+      4294902015,
+      4294902015,
+    ],
+    "highlightColour": 1728023040,
+    "highlightStyle": 0,
+    "enabled": true,
+    "tileMode": [
+      1,
+      1,
+      1,
+      1,
+      1,
+    ],
+    "resourceVersion": "1.0",
+    "loadedVersion": null,
+    "resourceType": "GMNineSliceData",
+  },
   "parent": {
     "name": "Interface",
     "path": "folders/Sprites/Interface.yy",
